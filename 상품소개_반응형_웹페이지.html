@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>국민 떡볶이 | 상품 소개</title>
+  <style>
+    :root { --ink:#2b1d1a; --muted:#75635e; --accent:#d9381e; --soft:#fdf6f2; --line:##f0dfd8; --white:#fff; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-padding-top:92px; }
+    body { margin:0; color:var(--ink); font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif; background:#fff; line-height:1.75; }
+    a { color:inherit; text-decoration:none; }
+    img { display:block; width:100%; height:100%; object-fit:cover; }
+    .wrap { width:min(1100px, calc(100% - 40px)); margin:auto; }
+    header { padding:32px 0 24px; text-align:center; background:#fdf8f5; }
+    .eyebrow { font-size:12px; letter-spacing:.23em; color:var(--accent); font-weight:bold; }
+    h1 { margin:7px 0 5px; font-size:clamp(30px,5vw,46px); letter-spacing:-.05em; }
+    header p { margin:0; color:var(--muted); font-size:15px; }
+    nav { position:sticky; top:0; z-index:20; background:rgba(255,255,255,.97); border-bottom:1px solid var(--line); box-shadow:0 3px 15px #163f2410; }
+    nav .wrap { display:flex; justify-content:center; gap:clamp(5px,3vw,36px); }
+    nav a { padding:17px 10px; font-size:14px; font-weight:700; border-bottom:3px solid transparent; white-space:nowrap; }
+    nav a:hover,nav a:focus-visible { color:var(--accent); border-color:var(--accent); outline:none; }
+    .hero { background:linear-gradient(110deg,#fff3ed,#fdf9f3); padding:65px 0; }
+    .hero-grid { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:55px; }
+    .hero h2 { font-size:clamp(32px,4.5vw,54px); letter-spacing:-.06em; line-height:1.3; margin:12px 0 22px; }
+    .hero p { color:#61736a; max-width:450px; }
+    .pill { display:inline-block; background:#ffe4dc; color:#c82d14; border-radius:30px; padding:6px 15px; font-size:13px; font-weight:bold; }
+    .hero-picture { height:420px; border-radius:24px; overflow:hidden; box-shadow:0 18px 38px #254a3322; }
+    .btn { display:inline-block; margin-top:18px; background:var(--accent); color:#fff; padding:13px 25px; border-radius:9px; font-weight:bold; }
+    .btn:hover { background:#b0250f; }
+    section.content { padding:82px 0; }
+    section.alt { background#fdf8f5; }
+    .section-head { text-align:center; margin-bottom:35px; }
+    .section-head h2 { margin:7px 0; font-size:clamp(25px,4vw,34px); letter-spacing:-.04em; }
+    .section-head p { margin:0; color:var(--muted); }
+    .features { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .feature { background:#fff; border:1px solid var(--line); border-radius:16px; padding:29px 23px; }
+    .feature .symbol { font-size:29px; }
+    .feature h3 { margin:10px 0 7px; font-size:19px; }
+    .feature p { color:var(--muted); margin:0; font-size:14px; }
+    .gallery { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .gallery figure { margin:0; border-radius:17px; overflow:hidden; background:#fff; border:1px solid var(--line); }
+    .gallery img { height:260px; }
+    figcaption { padding:13px 16px; color:var(--muted); font-size:14px; }
+    .video-box { max-width:850px; margin:auto; border-radius:20px; overflow:hidden; background:#2b1d1a; box-shadow:0 12px 32px #234b3422; }
+    video { display:block; width:100%; aspect-ratio:16/9; background::#2b1d1a; }
+    .video-note { text-align:center; color:var(--muted); font-size:14px; margin-top:16px; }
+    .details { max-width:850px; margin:auto; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+    .details table { width:100%; border-collapse:collapse; }
+    .details th,.details td { padding:19px 22px; border-bottom:1px solid var(--line); text-align:left; font-size:15px; }
+    .details tr:last-child th,.details tr:last-child td { border-bottom:0; }
+    .details th { background:#fdf5f2; width:30%; }
+    .details td { color:#594742; }
+    .closing { text-align:center; padding:30px 0 0; }
+    footer { padding:34px 20px; text-align:center; background:#2b1d1a; color:##e6d8d3; font-size:13px; }
+    @media (max-width:700px) {
+      .wrap { width:min(100% - 28px,1100px); }
+      nav .wrap { gap:0; justify-content:space-between; }
+      nav a { font-size:12px; padding:14px 4px; }
+      .hero { padding:40px 0; }
+      .hero-grid { grid-template-columns:1fr; gap:28px; }
+      .hero-picture { height:320px; }
+      section.content { padding:58px 0; }
+      .features,.gallery { grid-template-columns:1fr; }
+      .gallery img { height:260px; }
+      .details th,.details td { padding:14px 12px; font-size:13px; }
+    }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <!-- ① 웹페이지 제목: 상품에 맞게 수정하세요. -->
+  <header id="top">
+    <div class="wrap">
+      <div class="eyebrow">K-STREET FOOD</div>
+      <h1>국민 떡볶이</h1>
+      <p>오늘 하루 수고한 나를 위한 가장 완벽한 소울푸드</p>
+    </div>
+  </header>
+
+  <!-- ② 메뉴: href의 #이름은 아래 section의 id와 연결됩니다. -->
+  <nav aria-label="상품 소개 메뉴">
+    <div class="wrap">
+      <a href="#intro">상품 소개</a>
+      <a href="#images">상품 이미지</a>
+      <a href="#video">상품 소개 동영상</a>
+      <a href="#detail">상품 상세페이지</a>
+    </div>
+  </nav>
+
+  <main>
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="pill"> K-SPICY FOOD</span>
+          <h2>멈출 수 없는 매콤함,<br>더 화끈하게.</h2>
+          <p>깊은 감칠맛의 특제 양념과 쫄깃한 떡의 조화. 스트레스 날리는 화끈한 떡볶이로 오늘 하루를 채워보세요.</p>
+          <a class="btn" href="#intro">상품 자세히 보기</a>
+        </div>
+        <!-- 실습: 아래 이미지 주소를 자신의 상품 이미지 파일명 product.jpg 으로 변경하세요. -->
+        <div class="hero-picture"><img src="product.jpg" alt="텀블러 상품 연출 이미지"></div>
+      </div>
+    </div>
+
+    <!-- ③ 상품 소개 -->
+    <section id="intro" class="content">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">01 · INTRODUCTION</div><h2>상품 소개</h2><p>집에서도 줄 서서 먹던 골목 맛집 그대로</p></div>
+        <div class="features">
+          <article class="feature"><div class="symbol">🔥</div><h3>깊고 진한 특제 소스</h3><p>황금 비율로 배합한 비법 양념으로 깔끔하면서도 중독성 있는 감칠맛을 완성했습니다.</p></article>
+          <article class="feature"><div class="symbol">⏱️</div><h3>단 5~10분, 초간편 조리</h3><p>해동 없이 냄비에 넣고 끓이기만 하면 갓 만든 듯 쫄깃한 떡볶이가 완성됩니다..</p></article>
+          <article class="feature"><div class="symbol">❄️</div><h3>냉동실 필수 쟁여템</h3><p>출출한 야식부터 든든한 한 끼까지, 보관 걱정 없이 언제든 꺼내 즐기세요..</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ④ 상품 이미지: 원하는 사진 파일로 교체하세요. -->
+    <section id="images" class="content alt">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">02 · GALLERY</div><h2>상품 이미지</h2><p>다양한 분위기에서 만나는 온유 텀블러</p></div>
+        <div class="gallery">
+          <figure><img src="tteokbokki-1.jpg" alt="옛날 떡볶이"><figcaption>옛날 떡볶이</figcaption></figure>
+          <figure><img src="tteokbokki-2.jpg" alt="기름 떡볶이"><figcaption>기름 떡볶이</figcaption></figure>
+          <figure><img src="tteokbokki-3.jpg" alt="크림 까르보 떡볶이"><figcaption>크림 까르보 떡볶이</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑤ 동영상: 같은 폴더에 product-video.mp4 파일을 넣으면 재생됩니다. -->
+    <section id="video" class="content">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">03 · VIDEO</div><h2>상품 소개 동영상</h2><p>영상으로 더 생생하게 만나보세요</p></div>
+       <div class="video-box">
+          <video controls preload="metadata" poster="product-video">
+            <source src="product-video.mp4" type="video/mp4">
+            브라우저가 동영상 재생을 지원하지 않습니다.
+          </video>
+        </div>
+        <p class="video-note">※ 예시 동영상 파일은 포함되지 않았습니다. HTML 파일과 같은 폴더에 <strong>product-video.mp4</strong>를 넣으면 재생됩니다.</p>
+      </div>
+    </section>
+
+    <!-- ⑥ 상품 상세정보: 상품에 맞게 내용을 수정하세요. -->
+    <section id="detail" class="content alt">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">04 · PRODUCT DETAILS</div><h2>상품 상세페이지</h2><p>구매 전 알아두면 좋은 상품 정보</p></div>
+        <div class="details">
+          <table>
+            <tbody>
+              <tr><th scope="row">상품명</th><td>골목떡볶이</td></tr>
+              <tr><th scope="row">가격</th><td>8,900원 ~ 14,900원 (옵션별 상이)</td></tr>
+              <tr><th scope="row">중량</th><td>>500g (2인분 기준)</td></tr>
+              <tr><th scope="row">구성 및 맛</th><td>골목 오리지널 떡볶이 · 떡튀순 풀세트 · 기름 떡볶이  ·  크림까르보 떡볶이</td></tr>
+              <tr><th scope="row">보관 방법</th><td>-18℃ 이하 냉동 보관 (제조일로부터 12개월)</td></tr>
+              <tr><th scope="row">사용 시 주의</th><td>해동 없이 끓는 물에 조리하며, 끓어오를 때 떡이 눌어붙지 않도록 잘 저어주세요.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="closing"><a class="btn" href="#top">맨 위로 이동 ↑</a></div>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 ONEU LIFESTYLE · 소프트웨어융합콘텐츠제작 실습용 예제</footer>
+</body>
+</html>
